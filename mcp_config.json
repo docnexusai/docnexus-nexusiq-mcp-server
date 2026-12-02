@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "docnexus-nexusiq": {
+      "serverUrl": "https://mcp.docnexus.ai/nexusiq/mcp"
+    }
+  }
+}

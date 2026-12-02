@@ -60,10 +60,26 @@ Settings → Apps & Connectors → **Create** (Developer mode) → paste `https:
 
 ### Gemini CLI
 
+Install the extension (this repo is a Gemini CLI extension):
+
 ```bash
-gemini mcp add -t http docnexus-nexusiq https://mcp.docnexus.ai/nexusiq/mcp
+gemini extensions install https://github.com/docnexusai/docnexus-nexusiq-mcp-server
 gemini   # then: /mcp auth docnexus-nexusiq
 ```
+
+Or add the server directly:
+
+```bash
+gemini mcp add -t http docnexus-nexusiq https://mcp.docnexus.ai/nexusiq/mcp
+```
+
+### Antigravity
+
+```bash
+agy plugin install https://github.com/docnexusai/docnexus-nexusiq-mcp-server
+```
+
+Then open `/plugin`, expand **docnexus-nexusiq** under Installed, and choose **Sign in**.
 
 ### Any other MCP client
 

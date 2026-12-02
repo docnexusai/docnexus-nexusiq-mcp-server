@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "docnexus-nexusiq",
+  "displayName": "DocNexus NexusIQ",
+  "description": "Ask US healthcare claims questions in plain English and get answers with numbers, tables and the SQL used, with your DocNexus NexusIQ account.",
+  "version": "1.0.0",
+  "author": { "name": "DocNexus", "url": "https://docnexus.ai" },
+  "homepage": "https://mcp.docnexus.ai",
+  "repository": "https://github.com/docnexusai/docnexus-nexusiq-mcp-server",
+  "keywords": ["healthcare", "claims", "analytics", "nexusiq", "mcp"],
+  "logo": "assets/logo.png"
+}

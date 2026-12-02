@@ -1,0 +1,11 @@
+{
+  "name": "docnexus-nexusiq",
+  "version": "1.0.0",
+  "description": "Ask US healthcare claims questions in plain English; get answers with numbers, tables and the SQL used.",
+  "mcpServers": {
+    "docnexus-nexusiq": {
+      "httpUrl": "https://mcp.docnexus.ai/nexusiq/mcp",
+      "timeout": 120000
+    }
+  }
+}
